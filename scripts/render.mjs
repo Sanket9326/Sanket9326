@@ -29,15 +29,15 @@ function hero(mobile) {
   body += text(pad - 3, mobile ? 165 : 169, 'Sanket', mobile ? 78 : 88, c.text, 'font-weight="750" letter-spacing="-5"');
   body += text(pad - 3, mobile ? 235 : 244, 'Sawant', mobile ? 78 : 88, c.text, 'font-weight="750" letter-spacing="-5"');
   body += text(mobile ? 280 : 323, mobile ? 235 : 244, '.', mobile ? 78 : 88, c.lime, 'font-weight="750"');
-  body += text(pad, mobile ? 278 : 280, 'SDE-2 @ Xperate', mobile ? 19 : 20, c.muted);
+  body += text(pad, mobile ? 278 : 280, 'SDE 1 @ Seismic', mobile ? 19 : 20, c.muted);
   if (mobile) {
     body += line(pad, 310, w - pad, 310);
     body += mono(pad, 340, 'BACKEND ENGINEERING', 13, c.text, 'letter-spacing="1"');
-    body += mono(pad, 365, 'DISTRIBUTED SYSTEMS', 13, c.text, 'letter-spacing="1"');
+    body += mono(pad, 365, 'DISTRIBUTED SYSTEMS  /  AI AGENTS', 13, c.text, 'letter-spacing="1"');
     body += mono(pad, 398, '> build. understand. improve.', 12, c.lime);
     body += `<rect class="cursor" x="${pad + '> build. understand. improve.'.length * 7.2 + 6}" y="387" width="7" height="13" fill="${c.lime}"/>`;
   } else {
-    body += mono(pad, 326, 'BACKEND ENGINEERING  /  DISTRIBUTED SYSTEMS', 12, c.muted, 'letter-spacing=".7"');
+    body += mono(pad, 326, 'BACKEND  /  DISTRIBUTED SYSTEMS  /  AI AGENTS', 12, c.muted, 'letter-spacing=".7"');
     body += `<circle cx="741" cy="181" r="106" fill="url(#fade)" stroke="${c.edge}"/><circle class="orbit" cx="741" cy="181" r="82" fill="none" stroke="${c.lime}" stroke-opacity=".3" stroke-dasharray="2 15"/>`;
     body += `<path d="M584 181H898M741 87V273" stroke="${c.edge}"/><path class="packet" d="M584 181H898M741 87V273" fill="none" stroke="${c.lime}" stroke-width="2" stroke-dasharray="8 52"/>`;
     body += rect(695, 135, 92, 92, c.panel, 22);
@@ -48,16 +48,16 @@ function hero(mobile) {
     }
     body += mono(741, 328, 'build. understand. improve.', 12, c.lime, 'text-anchor="middle"');
   }
-  return svg(w, h, 'Sanket Sawant · Software Engineer', body, 'SDE-2 at Xperate, Pune, India. Backend engineering and distributed systems. An animated message flow connects API, events, workers, and data.');
+  return svg(w, h, 'Sanket Sawant · Software Engineer', body, 'SDE 1 at Seismic, Pune, India. Backend engineering, distributed systems, and AI agents. An animated message flow connects API, events, workers, and data.');
 }
 
 const stack = [
   ['01', 'Backend', 'C#', c.purple, 'C# / .NET / ASP.NET Core', 'EF Core · Java'],
-  ['02', 'Frontend', 'ng', c.pink, 'Angular / TypeScript', 'RxJS · SignalR'],
+  ['02', 'Frontend', 'ng', c.pink, 'Angular / React / TypeScript', 'RxJS · SignalR'],
   ['03', 'Messaging', '~>', c.lime, 'Kafka / Redis', 'Azure Service Bus'],
   ['04', 'Data', 'db', c.blue, 'PostgreSQL / SQL Server', 'Qdrant · MinIO'],
-  ['05', 'Cloud & delivery', '>_', c.orange, 'Azure / Docker / Kubernetes', 'Helm · Argo CD'],
-  ['06', 'Observability', '/~', c.lime, 'OpenTelemetry', 'Prometheus · Grafana'],
+  ['05', 'Cloud & delivery', '>_', c.orange, 'Azure / Docker / Kubernetes', 'Helm · Argo CD · OpenTelemetry'],
+  ['06', 'AI & LLMs', 'AI', c.lime, 'AI Agents / LLM systems', 'Tool calling · RAG · Agents'],
 ];
 
 function toolbox(mobile) {

@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-  <img src="./assets/hero.svg" width="100%" alt="Sanket Sawant. Software Engineer, SDE-2 at Xperate. Backend engineering and distributed systems. Pune, India." />
+  <img src="./assets/hero.svg" width="100%" alt="Sanket Sawant. Software Engineer, SDE 1 at Seismic. Backend engineering, distributed systems, and AI agents. Pune, India." />
 </picture>
 
 <p align="center">
@@ -11,15 +11,17 @@
 
 ### A little about me
 
-I build **.NET backends, event-driven systems, and cloud integrations**. I like the engineering behind a smooth experience: clear contracts, fast APIs, and services that recover gracefully when something fails.
+I'm a Software Engineer at **Seismic**, building scalable **backend services and AI-powered systems** for an enterprise SaaS platform. My focus is **C# and .NET**, backend engineering, distributed systems, and applied AI.
 
-Currently going deeper into **distributed systems, system design, and observability**. Away from service boundaries and message queues, you'll find me working through algorithms on LeetCode.
+Day to day I work with **AI agents and LLMs**: how they're designed, integrated with backend services, and kept reliable in production through tool calling, orchestration, retrieval, and graceful failure handling.
+
+I learn by building. My **distributed search engine** and **StreamForge** video platform explore microservices, messaging, search, and background processing, with Angular as the interface. I'm also a top-ranked LeetCode problem solver worldwide.
 
 ### The stack
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/toolbox-mobile.svg" />
-  <img src="./assets/toolbox.svg" width="100%" alt="Backend: C#, .NET, ASP.NET Core, EF Core, Java. Frontend: Angular, TypeScript, RxJS, SignalR. Messaging: Kafka, Redis, Azure Service Bus. Data: PostgreSQL, SQL Server, Qdrant, MinIO. Cloud: Azure, Docker, Kubernetes, Helm, Argo CD. Observability: OpenTelemetry, Prometheus, Grafana." />
+  <img src="./assets/toolbox.svg" width="100%" alt="Backend: C#, .NET, ASP.NET Core, EF Core, Java. Frontend: Angular, React, TypeScript, RxJS, SignalR. Messaging: Kafka, Redis, Azure Service Bus. Data: PostgreSQL, SQL Server, Qdrant, MinIO. Cloud: Azure, Docker, Kubernetes, Helm, Argo CD, OpenTelemetry. AI and LLMs: AI agents, LLM systems, tool calling, retrieval, orchestration." />
 </picture>
 
 ### Practice, measured
